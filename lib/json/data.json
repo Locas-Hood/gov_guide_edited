@@ -1,0 +1,579 @@
+{
+  "ministries": [
+    {
+      "id": 1,
+      "name_ar": "وزارة الإدارة المحلية والبيئة",
+      "name_en": "Ministry of Local Administration and Environment",
+      "services": [
+        {
+          "title_ar": "ترخيص بناء جديد",
+          "title_en": "New Construction Permit",
+          "requirements_ar": ["مخطط كادسترائي", "بيان قيد عقاري", "مخططات هندسية مصدقة", "براءة ذمة بلدية"],
+          "requirements_en": ["Cadastral plan", "Real estate record", "Certified engineering plans", "Municipality clearance"],
+          "location_ar": "المحافظة / مجلس المدينة",
+          "icon": "architecture"
+        },
+        {
+          "title_ar": "تصديق عقد إيجار",
+          "title_en": "Rent Contract Attestation",
+          "requirements_ar": ["حضور الطرفين", "الهويات الشخصية", "بيان قيد عقاري", "براءة ذمة مالية"],
+          "requirements_en": ["Parties presence", "National IDs", "Property record", "Tax clearance"],
+          "location_ar": "مركز خدمة المواطن",
+          "icon": "gavel"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name_ar": "وزارة الاتصالات وتقانة المعلومات",
+      "name_en": "Ministry of Communications and Technology",
+      "services": [
+        {
+          "title_ar": "تركيب خط هاتف أرضي",
+          "title_en": "Landline Installation",
+          "requirements_ar": ["صورة الهوية", "سند إقامة أو عقد آجار", "طلب خطي"],
+          "requirements_en": ["ID Copy", "Residence certificate", "Written request"],
+          "location_ar": "المركز الهاتفي",
+          "icon": "phone"
+        },
+        {
+          "title_ar": "الاعتراض على الدعم",
+          "title_en": "Subsidy Appeal",
+          "requirements_ar": ["رقم البطاقة الذكية", "بيان ملكية مركبة/سفر (حسب الحالة)", "رقم الهاتف المرتبط"],
+          "requirements_en": ["Smart Card ID", "Ownership/Travel records", "Linked phone number"],
+          "location_ar": "منصة المواطن الإلكترونية",
+          "icon": "feedback"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name_ar": "وزارة الأشغال العامة والإسكان",
+      "name_en": "Ministry of Public Works and Housing",
+      "services": [
+        {
+          "title_ar": "اكتتاب على شقة سكنية",
+          "title_en": "Housing Subscription",
+          "requirements_ar": ["صورة الهوية", "بيان عائلي", "دفعة أولى مصرفية", "ألا يكون مستفيداً سابقاً"],
+          "requirements_en": ["ID Copy", "Family record", "Initial bank deposit", "No prior benefits"],
+          "location_ar": "المؤسسة العامة للإسكان",
+          "icon": "domain"
+        },
+        {
+          "title_ar": "نقل ملكية مسكن شبابي",
+          "title_en": "Youth Housing Title Transfer",
+          "requirements_ar": ["حضور الطرفين", "براءة ذمة مالية للمسكن", "تسديد الأقساط المترتبة"],
+          "requirements_en": ["Both parties presence", "Financial clearance", "Installment settlement"],
+          "location_ar": "الجمعيات السكنية / مؤسسة الإسكان",
+          "icon": "swap_horiz"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name_ar": "وزارة الإعلام",
+      "name_en": "Ministry of Information",
+      "services": [
+        {
+          "title_ar": "ترخيص وسيلة إعلامية",
+          "title_en": "Media Outlet Licensing",
+          "requirements_ar": ["خلاصة سجل عدلي", "شهادة جامعية", "خطة العمل", "عقد ملكية/آجار للمقر"],
+          "requirements_en": ["Criminal record", "University degree", "Business plan", "Office contract"],
+          "location_ar": "ديوان وزارة الإعلام",
+          "icon": "newspaper"
+        },
+        {
+          "title_ar": "اعتماد صحفي أجنبي",
+          "title_en": "Foreign Press Accreditation",
+          "requirements_ar": ["كتاب من المؤسسة الإعلامية", "جواز السفر", "صورة شخصية", "تعبئة طلب الاعتماد"],
+          "requirements_en": ["Media organization letter", "Passport", "Photo", "Accreditation form"],
+          "location_ar": "مديرية الإعلام الخارجي",
+          "icon": "badge"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name_ar": "وزارة الاقتصاد والتجارة الخارجية",
+      "name_en": "Ministry of Economy and Foreign Trade",
+      "services": [
+        {
+          "title_ar": "إجازة استيراد",
+          "title_en": "Import License",
+          "requirements_ar": ["سجل تجاري", "براءة ذمة ضريبية", "فاتورة أولية", "رخصة صناعية (للمواد الأولية)"],
+          "requirements_en": ["Commercial register", "Tax clearance", "Proforma invoice", "Industrial license"],
+          "location_ar": "مديرية الاقتصاد بالمحافظة",
+          "icon": "shopping_cart"
+        },
+        {
+          "title_ar": "شهادة منشأ",
+          "title_en": "Certificate of Origin",
+          "requirements_ar": ["فاتورة التصدير", "بيان تعبئة", "عضوية غرفة التجارة/الصناعة"],
+          "requirements_en": ["Export invoice", "Packing list", "Chamber membership"],
+          "location_ar": "غرفة التجارة / مديرية الاقتصاد",
+          "icon": "description"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name_ar": "وزارة الأوقاف",
+      "name_en": "Ministry of Awqaf",
+      "services": [
+        {
+          "title_ar": "تسجيل الحج",
+          "title_en": "Hajj Registration",
+          "requirements_ar": ["جواز سفر صالح", "صورة هوية", "تقرير طبي", "صور شخصية خلفية بيضاء"],
+          "requirements_en": ["Valid passport", "ID copy", "Medical report", "White BG photos"],
+          "location_ar": "منصة الحج الإلكترونية / مديريات الأوقاف",
+          "icon": "mosque"
+        },
+        {
+          "title_ar": "استثمار عقار وقفي",
+          "title_en": "Awqaf Property Investment",
+          "requirements_ar": ["طلب استثمار", "صورة الهوية", "كفالة بنكية (في بعض الحالات)"],
+          "requirements_en": ["Investment request", "ID copy", "Bank guarantee"],
+          "location_ar": "دائرة الاستثمار في مديرية الأوقاف",
+          "icon": "business"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name_ar": "وزارة التربية والتعليم",
+      "name_en": "Ministry of Education",
+      "services": [
+        {
+          "title_ar": "مصدقة شهادة ثانوية",
+          "title_en": "High School Certificate Copy",
+          "requirements_ar": ["صورة الهوية", "طلب رسمي", "طوابع تعليم"],
+          "requirements_en": ["ID Copy", "Official request", "Education stamps"],
+          "location_ar": "دائرة الامتحانات بمديرية التربية",
+          "icon": "school"
+        },
+        {
+          "title_ar": "تعديل شهادة غير سورية",
+          "title_en": "Foreign Certificate Equivalency",
+          "requirements_ar": ["أصل الشهادة مصدق", "تسلسل دراسي", "ترجمة مصدقة (إذا كانت بلغة أجنبية)"],
+          "requirements_en": ["Original certified cert", "Academic sequence", "Certified translation"],
+          "location_ar": "مديرية التقويم والتعادل",
+          "icon": "translate"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name_ar": "وزارة التعليم العالي والبحث العلمي",
+      "name_en": "Ministry of Higher Education",
+      "services": [
+        {
+          "title_ar": "تصديق شهادة جامعية",
+          "title_en": "University Degree Attestation",
+          "requirements_ar": ["الشهادة الأصلية", "تصديق رئاسة الجامعة", "طوابع وزارة التعليم العالي"],
+          "requirements_en": ["Original degree", "University attestation", "Higher Ed stamps"],
+          "location_ar": "رئاسة الجامعة / الوزارة",
+          "icon": "workspace_premium"
+        },
+        {
+          "title_ar": "طلب مفاضلة عامة",
+          "title_en": "University Admission Request",
+          "requirements_ar": ["وثيقة الثانوية", "صورة هوية", "تعبئة بطاقة المفاضلة الإلكترونية"],
+          "requirements_en": ["High school doc", "ID copy", "Electronic admission form"],
+          "location_ar": "مراكز المفاضلة في الجامعات",
+          "icon": "app_registration"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name_ar": "وزارة التنمية الإدارية",
+      "name_en": "Ministry of Administrative Development",
+      "services": [
+        {
+          "title_ar": "التقدم لمسابقة توظيف",
+          "title_en": "Job Competition Application",
+          "requirements_ar": ["صورة الهوية", "مؤهل علمي مطابق", "سجل عدلي", "وثيقة إنهاء خدمة العلم (للذكور)"],
+          "requirements_en": ["ID Copy", "Education degree", "Criminal record", "Military service doc"],
+          "location_ar": "منصة جدارة / الوزارة المعنية",
+          "icon": "work"
+        },
+        {
+          "title_ar": "طلب دورة تدريبية",
+          "title_en": "Training Course Request",
+          "requirements_ar": ["بيان وظيفي", "موافقة الجهة العامة", "تعبئة استمارة التدريب"],
+          "requirements_en": ["Job status statement", "Entity approval", "Training form"],
+          "location_ar": "مركز القادة / معهد الإدارة العامة",
+          "icon": "model_training"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name_ar": "وزارة الثقافة",
+      "name_en": "Ministry of Culture",
+      "services": [
+        {
+          "title_ar": "إيداع مؤلف (رقم معياري)",
+          "title_en": "Book Deposit (ISBN)",
+          "requirements_ar": ["3 نسخ من الكتاب", "صورة هوية المؤلف", "تعبئة نموذج الإيداع"],
+          "requirements_en": ["3 Book copies", "Author ID", "Deposit form"],
+          "location_ar": "مكتبة الأسد الوطنية",
+          "icon": "menu_book"
+        },
+        {
+          "title_ar": "ترخيص فرقة فنية",
+          "title_en": "Artistic Group Licensing",
+          "requirements_ar": ["أسماء الأعضاء وهوياتهم", "النظام الداخلي للفرقة", "طلب رسمي"],
+          "requirements_en": ["Members list & IDs", "Internal bylaws", "Official request"],
+          "location_ar": "مديرية المسارح والموسيقى",
+          "icon": "theater_comedy"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name_ar": "وزارة الخارجية والمغتربين",
+      "name_en": "Ministry of Foreign Affairs and Expatriates",
+      "services": [
+        {
+          "title_ar": "تصديق قنصلي",
+          "title_en": "Consular Attestation",
+          "requirements_ar": ["الوثيقة الأصلية مصدقة من الوزارة المعنية", "طوابع الخارجية"],
+          "requirements_en": ["Original certified doc", "MOFA stamps"],
+          "location_ar": "مكتب التصديق القنصلي",
+          "icon": "history_edu"
+        },
+        {
+          "title_ar": "الوكالة الخارجية",
+          "title_en": "External Power of Attorney",
+          "requirements_ar": ["تنظيمها في السفارة", "صورة هوية الوكيل", "الرسوم القنصلية"],
+          "requirements_en": ["Organized at Embassy", "Agent ID copy", "Consular fees"],
+          "location_ar": "السفارة السورية / وزارة الخارجية",
+          "icon": "assignment"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name_ar": "وزارة الداخلية",
+      "name_en": "Ministry of Interior",
+      "services": [
+        {
+          "title_ar": "استخراج جواز سفر",
+          "title_en": "Passport Issuance",
+          "requirements_ar": ["حجز منصة", "الهوية الشخصية", "2 صورة شخصية", "موافقة التجنيد"],
+          "requirements_en": ["Platform booking", "National ID", "2 Photos", "Military approval"],
+          "location_ar": "إدارة الهجرة والجوازات",
+          "icon": "auto_stories"
+        },
+        {
+          "title_ar": "سجل عدلي (غير محكوم)",
+          "title_en": "Non-Conviction Cert",
+          "requirements_ar": ["الهوية الشخصية", "طابع مالي"],
+          "requirements_en": ["National ID", "Financial stamp"],
+          "location_ar": "الأمن الجنائي / مراكز خدمة المواطن",
+          "icon": "verified_user"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name_ar": "وزارة الدفاع",
+      "name_en": "Ministry of Defense",
+      "services": [
+        {
+          "title_ar": "تأجيل خدمة العلم",
+          "title_en": "Military Postponement",
+          "requirements_ar": ["مصدقة جامعية حديثة", "دفتر خدمة العلم", "الهوية الشخصية"],
+          "requirements_en": ["Recent university cert", "Military book", "National ID"],
+          "location_ar": "شعبة التجنيد",
+          "icon": "military_tech"
+        },
+        {
+          "title_ar": "بيان وضع عسكري",
+          "title_en": "Military Status Record",
+          "requirements_ar": ["دفتر خدمة العلم", "صورة الهوية", "طلب رسمي"],
+          "requirements_en": ["Military book", "ID copy", "Official request"],
+          "location_ar": "شعبة التجنيد",
+          "icon": "assignment_ind"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name_ar": "وزارة النقل",
+      "name_en": "Ministry of Transport",
+      "services": [
+        {
+          "title_ar": "تجديد رخصة قيادة",
+          "title_en": "Driving License Renewal",
+          "requirements_ar": ["الرخصة القديمة", "فحص طبي", "صورة هوية", "براءة ذمة مرور"],
+          "requirements_en": ["Old license", "Medical exam", "ID copy", "Traffic clearance"],
+          "location_ar": "مديرية النقل / مراكز إجازات السوق",
+          "icon": "directions_car"
+        },
+        {
+          "title_ar": "نقل ملكية مركبة",
+          "title_en": "Vehicle Title Transfer",
+          "requirements_ar": ["عقد البيع", "فحص فني للمركبة", "براءة ذمة مالية", "تأمين إلزامي"],
+          "requirements_en": ["Sale contract", "Technical inspection", "Financial clearance", "Insurance"],
+          "location_ar": "مديرية النقل بالمحافظة",
+          "icon": "swap_horiz"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name_ar": "وزارة المالية",
+      "name_en": "Ministry of Finance",
+      "services": [
+        {
+          "title_ar": "براءة ذمة مالية",
+          "title_en": "Tax Clearance",
+          "requirements_ar": ["طلب براءة ذمة", "صورة الهوية", "تسديد الضرائب المستحقة"],
+          "requirements_en": ["Clearance request", "ID Copy", "Tax settlement"],
+          "location_ar": "مديرية المالية",
+          "icon": "payments"
+        },
+        {
+          "title_ar": "بيان قيد مالي لعقار",
+          "title_en": "Financial Property Record",
+          "requirements_ar": ["رقم العقار والمنطقة", "هوية المالك", "طابع مالي"],
+          "requirements_en": ["Property number/zone", "Owner ID", "Financial stamp"],
+          "location_ar": "المالية - قسم العقارات",
+          "icon": "article"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name_ar": "وزارة الكهرباء",
+      "name_en": "Ministry of Electricity",
+      "services": [
+        {
+          "title_ar": "اشتراك عداد جديد",
+          "title_en": "New Electricity Meter",
+          "requirements_ar": ["سند ملكية أو آجار", "براءة ذمة من المالية", "صورة هوية", "مخطط موقع"],
+          "requirements_en": ["Title deed/Rent doc", "Tax clearance", "ID copy", "Site map"],
+          "location_ar": "شركة الكهرباء بالمحافظة",
+          "icon": "electric_bolt"
+        },
+        {
+          "title_ar": "براءة ذمة كهرباء",
+          "title_en": "Electricity Clearance",
+          "requirements_ar": ["رقم الاشتراك", "آخر فاتورة مسددة", "هوية المشترك"],
+          "requirements_en": ["Subscription number", "Last paid bill", "Subscriber ID"],
+          "location_ar": "مركز طوارئ أو جباية الكهرباء",
+          "icon": "receipt_long"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name_ar": "وزارة العدل",
+      "name_en": "Ministry of Justice",
+      "services": [
+        {
+          "title_ar": "وكالة قضائية",
+          "title_en": "Judicial Power of Attorney",
+          "requirements_ar": ["حضور الموكل", "الهوية الشخصية", "طابع المحامين"],
+          "requirements_en": ["Principal presence", "National ID", "Lawyers stamp"],
+          "location_ar": "الكاتب بالعدل",
+          "icon": "gavel"
+        },
+        {
+          "title_ar": "بيان حكم قضائي",
+          "title_en": "Court Ruling Statement",
+          "requirements_ar": ["رقم الدعوى", "تاريخ الحكم", "طابع عدلي", "هوية صاحب العلاقة"],
+          "requirements_en": ["Case number", "Ruling date", "Justice stamp", "ID of applicant"],
+          "location_ar": "دائرة سجل الأساس بالمحكمة",
+          "icon": "assignment_turned_in"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name_ar": "وزارة الطوارئ والكوارث",
+      "name_en": "Ministry of Emergencies and Disasters",
+      "services": [
+        {
+          "title_ar": "بلاغ أضرار كارثة",
+          "title_en": "Disaster Damage Report",
+          "requirements_ar": ["إثبات ملكية المتضرر", "ضبط شرطة بالضرر", "صورة الهوية", "صور للأضرار"],
+          "requirements_en": ["Ownership proof", "Police report", "ID Copy", "Damage photos"],
+          "location_ar": "وحدة الإدارة المحلية / الدفاع المدني",
+          "icon": "emergency"
+        },
+        {
+          "title_ar": "طلب معونة إغاثية",
+          "title_en": "Relief Aid Request",
+          "requirements_ar": ["بيان عائلي", "شهادة تضرر", "إثبات سكن"],
+          "requirements_en": ["Family record", "Damage certificate", "Residence proof"],
+          "location_ar": "لجنة الإغاثة الفرعية بالمحافظة",
+          "icon": "volunteer_activism"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name_ar": "وزارة الطاقة",
+      "name_en": "Ministry of Energy",
+      "services": [
+        {
+          "title_ar": "ترخيص طاقة متجددة",
+          "title_en": "Renewable Energy License",
+          "requirements_ar": ["دراسة فنية للمشروع", "سند ملكية الأرض", "موافقة بيئية", "صورة هوية"],
+          "requirements_en": ["Technical study", "Land title deed", "Environmental approval", "ID copy"],
+          "location_ar": "المركز الوطني لبحوث الطاقة",
+          "icon": "solar_power"
+        },
+        {
+          "title_ar": "تخصيص مواد بترولية (صناعي)",
+          "title_en": "Petroleum Allocation (Industrial)",
+          "requirements_ar": ["رخصة صناعية سارية", "براءة ذمة مالية", "كشف تقدير حاجة"],
+          "requirements_en": ["Valid industrial license", "Tax clearance", "Need assessment"],
+          "location_ar": "مديرية المحروقات (سادكوب)",
+          "icon": "oil_barrel"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name_ar": "وزارة الصناعة",
+      "name_en": "Ministry of Industry",
+      "services": [
+        {
+          "title_ar": "رخصة صناعية",
+          "title_en": "Industrial License",
+          "requirements_ar": ["سجل صناعي", "موافقة بلدية", "موافقة بيئية", "مخطط آلات"],
+          "requirements_en": ["Industrial register", "Municipality approval", "Environmental approval", "Machines layout"],
+          "location_ar": "مديرية الصناعة بالمحافظة",
+          "icon": "factory"
+        },
+        {
+          "title_ar": "تسجيل علامة تجارية",
+          "title_en": "Trademark Registration",
+          "requirements_ar": ["نموذج العلامة", "سجل تجاري/صناعي", "طلب حماية العلامة", "الرسوم القانونية"],
+          "requirements_en": ["Trademark design", "Comm/Ind register", "Protection form", "Legal fees"],
+          "location_ar": "مديرية حماية الملكية",
+          "icon": "copyright"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name_ar": "وزارة الصحة",
+      "name_en": "Ministry of Health",
+      "services": [
+        {
+          "title_ar": "ترخيص صيدلية",
+          "title_en": "Pharmacy Licensing",
+          "requirements_ar": ["شهادة جامعية مصدقة", "عقد ملكية/آجار", "مخطط مساحي للمحل", "تسجيل بنقابة الصيادلة"],
+          "requirements_en": ["Certified degree", "Property/Rent contract", "Shop survey plan", "Pharmacists Union reg"],
+          "location_ar": "مديرية الصحة بالمحافظة",
+          "icon": "local_pharmacy"
+        },
+        {
+          "title_ar": "تصديق تقرير طبي",
+          "title_en": "Medical Report Attestation",
+          "requirements_ar": ["التقرير الأصلي", "ختم النقابة", "هوية المريض"],
+          "requirements_en": ["Original report", "Union stamp", "Patient ID"],
+          "location_ar": "مديرية الصحة - قسم الدواوين",
+          "icon": "medication"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name_ar": "وزارة الشؤون الاجتماعية والعمل",
+      "name_en": "Ministry of Social Affairs and Labor",
+      "services": [
+        {
+          "title_ar": "بطاقة معاق",
+          "title_en": "Disability Card",
+          "requirements_ar": ["تقرير طبي من لجنة تخصصية", "صور شخصية عدد 2", "صورة هوية"],
+          "requirements_en": ["Medical committee report", "2 Photos", "ID Copy"],
+          "location_ar": "مديرية الشؤون الاجتماعية",
+          "icon": "accessible"
+        },
+        {
+          "title_ar": "ترخيص جمعية خيرية",
+          "title_en": "NGO Licensing",
+          "requirements_ar": ["النظام الداخلي", "أسماء المؤسسين (10 على الأقل)", "سجل عدلي للمؤسسين", "بيان مقر"],
+          "requirements_en": ["Internal bylaws", "Founders list (min 10)", "Criminal records", "Office statement"],
+          "location_ar": "وزارة الشؤون الاجتماعية - دائرة الجمعيات",
+          "icon": "groups"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name_ar": "وزارة السياحة",
+      "name_en": "Ministry of Tourism",
+      "services": [
+        {
+          "title_ar": "ترخيص منشأة سياحية",
+          "title_en": "Tourism Entity License",
+          "requirements_ar": ["مخطط هندسي", "رخصة بناء", "موافقة صحية", "سجل تجاري"],
+          "requirements_en": ["Engineering plan", "Construction permit", "Health approval", "Commercial register"],
+          "location_ar": "مديرية السياحة بالمحافظة",
+          "icon": "hotel"
+        },
+        {
+          "title_ar": "بطاقة أدلاء سياحيين",
+          "title_en": "Tourist Guide ID",
+          "requirements_ar": ["شهادة لغات", "دورة تأهيل سياحي", "صورة هوية", "سجل عدلي"],
+          "requirements_en": ["Languages cert", "Qualification course", "ID copy", "Criminal record"],
+          "location_ar": "وزارة السياحة - مديرية التأهيل",
+          "icon": "explore"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name_ar": "وزارة الرياضة والشباب",
+      "name_en": "Ministry of Sports and Youth",
+      "services": [
+        {
+          "title_ar": "ترخيص نادي رياضي خاص",
+          "title_en": "Private Sports Club License",
+          "requirements_ar": ["مخطط للصالة", "قائمة بالأجهزة الرياضية", "موافقة الدفاع المدني", "سجل عدلي للمالك"],
+          "requirements_en": ["Gym layout", "Equipment list", "Civil defense approval", "Owner criminal record"],
+          "location_ar": "الاتحاد الرياضي العام / مديرية الرياضة",
+          "icon": "fitness_center"
+        },
+        {
+          "title_ar": "عضوية اتحاد رياضي",
+          "title_en": "Sports Federation Membership",
+          "requirements_ar": ["صورة الهوية", "صور شخصية", "تقرير طبي رياضي", "استمارة انتساب"],
+          "requirements_en": ["ID Copy", "Photos", "Sports medical report", "Affiliation form"],
+          "location_ar": "مقر الاتحاد الرياضي المعني",
+          "icon": "sports_soccer"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name_ar": "وزارة الزراعة والإصلاح الزراعي",
+      "name_en": "Ministry of Agriculture and Agrarian Reform",
+      "services": [
+        {
+          "title_ar": "رخصة حفر بئر زراعي",
+          "title_en": "Agricultural Well License",
+          "requirements_ar": ["سند ملكية الأرض", "بيان مساحة", "موافقة الموارد المائية", "صورة هوية"],
+          "requirements_en": ["Land title deed", "Area statement", "Water resources approval", "ID copy"],
+          "location_ar": "مديرية الزراعة - قسم الأراضي",
+          "icon": "water_drop"
+        },
+        {
+          "title_ar": "الحصول على غراس/أسمدة مدعومة",
+          "title_en": "Subsidized Seeds/Fertilizer",
+          "requirements_ar": ["التنظيم الزراعي (كرت فلاح)", "بيان حيازة أرض", "صورة هوية"],
+          "requirements_en": ["Agricultural card", "Land possession statement", "ID copy"],
+          "location_ar": "الوحدة الإرشادية بالمنطقة",
+          "icon": "grass"
+        }
+      ]
+    }
+  ]
+}
